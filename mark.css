@@ -1,0 +1,68 @@
+body {
+    font-family: Tahoma, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* ส่วนหัวเว็บ */
+.header {
+    background-color: #d97706;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+/* กรอบเนื้อหาตรงกลาง */
+.content {
+    width: 80%;
+    max-width: 750px;
+    margin: 20px auto;
+}
+
+/* กล่องข้อมูลวัดแต่ละแห่ง */
+.box {
+    background-color: white;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.box h2 {
+    color: #b45309;
+    margin-top: 0;
+}
+
+.box img {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 5px;
+}
+
+.box p {
+    line-height: 1.6;
+    color: #333333;
+}
+
+.place {
+    font-weight: bold;
+    color: #555555;
+}
+
+/* ส่วนท้ายเว็บ */
+.footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 14px;
+}
